@@ -264,7 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
             },
             { 
                 keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', '创业', '初创', '项目', '合作', '合伙', '技术创业', 'b2c', 'crews', 'hustleon', 'founder', 'co-founder', 'coo', 'cto', '创始人', '创业项目'], 
-                response: "工作之余，一达还在同时打造两个创业项目！他是 Crews（getcrews.app）的联合创始人兼 COO，这是一款集发现球友、球队与活动、运动社交、球队管理以及 Stripe 安全便捷支付于一体的运动健身应用。他还是 HustleOn（hustleon.ca）的联合创始人兼 COO & CTO，一个连接用户和实名认证独立服务商的本地服务平台，服务商零前期费用，并提供双方同意的可选视频记录功能来保障透明与信任。如果有兴趣交流或合作，欢迎在 LinkedIn 上联系他！" 
+                response: "工作之余，一达还在同时打造两个创业项目！他是 Crews（getcrews.app）的联合创始人兼 COO，这是一款健身与运动管理应用，支持自定义条件发现附近球友、加入球队、查找活动、社群互动，以及球队管理与 Stripe 安全便捷支付。他还是 HustleOn（hustleon.ca）的联合创始人兼 COO & CTO，一个连接用户与实名认证独立服务商的本地服务平台，服务商零前期费用，用户可直接查看报价、评分、真实评价和资质来选择最合适的人选。如果有兴趣交流或合作，欢迎在 LinkedIn 上联系他！" 
             },
             { 
                 keywords: ['experience', 'work', 'job', 'career', '经验', '工作', '职业', '经历', '专业', '背景', '履历'], 

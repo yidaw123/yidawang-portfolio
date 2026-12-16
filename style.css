@@ -519,6 +519,28 @@ section {
     margin-bottom: 0;
 }
 
+.venture-cta {
+    font-size: 0.98rem;
+    color: var(--text-heading);
+    font-weight: 500;
+    line-height: 1.55;
+    margin-top: auto;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(48, 54, 61, 0.7);
+    margin-bottom: 0;
+}
+
+.venture-cta a {
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+.venture-cta a:hover {
+    color: #9f7aea;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 /* Grid Layouts */
 .grid-2 {
     display: grid;

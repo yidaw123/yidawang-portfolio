@@ -264,7 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
             },
             { 
                 keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', 'b2c', 'tech startup', 'entrepreneurship', 'collaboration', 'partner', 'crews', 'hustleon', 'founder', 'co-founder', 'coo', 'cto', 'ventures'], 
-                response: "Outside of his day job, Yida is building two startups! He's Co-Founder and COO of Crews (getcrews.app), a sports and fitness app for discovering local players, teams, and events, connecting socially, managing sports teams, and handling secure, seamless payments with Stripe. He's also Co-Founder and COO & CTO of HustleOn (hustleon.ca), a local services platform connecting customers with verified independent providers, with no upfront provider fees and optional dual-consent video recording to keep jobs transparent. Reach out on LinkedIn if you'd like to connect!" 
+                response: "Outside of his day job, Yida is building two startups! He's Co-Founder and COO of Crews (getcrews.app), a fitness and sports management app where you can customize search criteria to discover nearby players, join teams, find local events, stay connected with communities, and handle team management and secure Stripe payments. He's also Co-Founder and COO & CTO of HustleOn (hustleon.ca), a local services platform connecting customers with ID-verified independent providers, with no upfront provider fees and upfront access to Hustlers' pricing, ratings, reviews, and qualifications. Reach out on LinkedIn if you'd like to connect!" 
             },
             { 
                 keywords: ['experience', 'work', 'job', 'career', 'background', 'history', 'professional', 'roles', 'positions'], 
