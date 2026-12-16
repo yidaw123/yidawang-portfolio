@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     const searchIndex = [
         { title: '首页', url: 'index-zh.html', snippet: '正高级数据科学经理 @ Circana' },
-        { title: 'Crews', url: 'index-zh.html#ventures', snippet: '联合创始人兼首席运营官 (Co-Founder and COO) — 多伦多本地运动健身社交应用' },
+        { title: 'Crews', url: 'index-zh.html#ventures', snippet: '联合创始人兼首席运营官 (Co-Founder and COO) — 运动发现、球队管理、社交与 Stripe 支付应用' },
         { title: 'HustleOn', url: 'index-zh.html#ventures', snippet: '联合创始人兼首席运营官与首席技术官 (Co-Founder and COO & CTO) — 实名认证本地服务平台' },
         { title: '工作经验概览', url: 'experience-zh.html', snippet: '职业经历概述' },
         { title: 'Circana（前身为 IRI 和 NPD Group）', url: 'experience-zh.html#circana', snippet: '项目与产品管理、数据科学' },
@@ -264,7 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
             },
             { 
                 keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', '创业', '初创', '项目', '合作', '合伙', '技术创业', 'b2c', 'crews', 'hustleon', 'founder', 'co-founder', 'coo', 'cto', '创始人', '创业项目'], 
-                response: "工作之余，一达还在同时打造两个创业项目！他是 Crews（getcrews.app）的联合创始人兼 COO，这是一款在大多伦多地区推出的运动健身社交应用，方便大家找球局、结识球友，也帮组织者轻松管理联赛和收款。他还是 HustleOn（hustleon.ca）的联合创始人兼 COO & CTO，一个连接用户和实名认证独立服务商的本地服务平台，服务商零前期费用，并提供双方同意的可选视频记录功能来保障透明与信任。如果有兴趣交流或合作，欢迎在 LinkedIn 上联系他！" 
+                response: "工作之余，一达还在同时打造两个创业项目！他是 Crews（getcrews.app）的联合创始人兼 COO，这是一款集发现球友、球队与活动、运动社交、球队管理以及 Stripe 安全便捷支付于一体的运动健身应用。他还是 HustleOn（hustleon.ca）的联合创始人兼 COO & CTO，一个连接用户和实名认证独立服务商的本地服务平台，服务商零前期费用，并提供双方同意的可选视频记录功能来保障透明与信任。如果有兴趣交流或合作，欢迎在 LinkedIn 上联系他！" 
             },
             { 
                 keywords: ['experience', 'work', 'job', 'career', '经验', '工作', '职业', '经历', '专业', '背景', '履历'], 
