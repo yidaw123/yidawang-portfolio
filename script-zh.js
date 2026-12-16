@@ -263,16 +263,24 @@ document.addEventListener('DOMContentLoaded', () => {
                 response: "您可以查看他的 Tableau 交互式简历，或从导航栏上方的'CV'下拉菜单下载 PDF 版本！" 
             },
             { 
-                keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', '创业', '初创', '项目', '合作', '合伙', '技术创业', 'b2c', 'crews', 'hustleon', 'founder', 'co-founder', 'coo', 'cto', '创始人', '创业项目'], 
-                response: "工作之余，一达还在同时打造两个创业项目！他是 Crews（getcrews.app）的联合创始人兼 COO，这是一款健身与运动管理应用，支持自定义条件发现附近球友、加入球队、查找活动、社群互动，以及球队管理与 Stripe 安全便捷支付。他还是 HustleOn（hustleon.ca）的联合创始人兼 COO & CTO，一个连接用户与实名认证独立服务商的本地服务平台，服务商零前期费用，用户可直接查看报价、评分、真实评价和资质来选择最合适的人选。如果有兴趣交流或合作，欢迎在 LinkedIn 上联系他！" 
+                keywords: ['crews', 'crews app', 'getcrews', '运动', '健身', '球赛', '联赛', '体育', '健身房', '赞助', 'stripe', '路线图', '市场推广', '合作方'], 
+                response: "在 Crews App（getcrews.app），一达担任联合创始人兼 COO，负责将公司愿景转化为可扩展的成熟业务——统筹日常运营、推动增长并制定产品战略（CEO 则专注于技术研发和公司整体方向）。\n\n他在 Crews 的四大核心板块：\n• 产品与战略：负责产品路线图、定义核心功能（匹配、用户档案、Stripe 支付），并指导技术团队明确开发方向。\n• 增长与市场：主导市场推广（GTM）策略、用户获取以及在大多伦多地区（GTA）的初期社区化落地。\n• 运营与财务：管理日常业务流程、早期团队与外包人力资源，以及账单、支付和营收等财务运营。\n• 合作与商业化：拓展联赛、健身房和 KOL 等战略合作，并打造 Pro 会员及赞助等营收模式。" 
+            },
+            { 
+                keywords: ['hustleon', 'hustle on', 'hustleon.ca', 'hustlers', '本地服务', '服务商', 'cto', 'cto/coo', '技术架构', '系统集成', '自动化', '可扩展', '商业化'], 
+                response: "在 HustleOn（hustleon.ca），一达担任联合创始人兼 CTO/COO，是平台的技术与运营双引擎——既负责搭建、维护并扩展平台技术，又同步推动业务运营和商业化战略。\n\n他在 HustleOn 的核心职责：\n• 技术与研发：主导技术战略、亲手参与编码、网站与平台开发、系统集成以及外部研发资源管理。\n• 产品与运营：统筹日常业务运营、推进流程优化、管理数据分析，并构建核心商业与盈利模式。\n• 增长与可扩展性：在业务中引入自动化，确保技术架构随用户增长平滑扩展，并通过提升运营效率支持市场推广。" 
+            },
+            { 
+                keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', '创业', '初创', '项目', '合作', '合伙', '技术创业', 'b2c', 'founder', 'co-founder', 'coo', '创始人', '创业项目'], 
+                response: "在 Circana 的日常工作之外，一达还联合创立了两个创业项目：\n• Crews App（getcrews.app）——联合创始人兼 COO：全面负责产品路线图与战略、市场增长、日常运营与财务，以及合作拓展与商业化。\n• HustleOn（hustleon.ca）——联合创始人兼 CTO/COO：担任技术与运营核心引擎，亲自参与代码与平台架构开发，并统筹运营、数据分析、自动化和商业化模式。\n\n您可以直接问我关于 Crews 或 HustleOn 的具体细节！" 
             },
             { 
                 keywords: ['experience', 'work', 'job', 'career', '经验', '工作', '职业', '经历', '专业', '背景', '履历'], 
-                response: "一达拥有令人印象深刻的多元化职业经历！他目前在 Circana 担任高级管理职位，此前曾在安大略省警察局从事数据分析和业务运营，还在芝加哥大学犯罪实验室参与了多个开创性项目，包括开发芝加哥市首个公共数据仪表板！" 
+                response: "一达拥有横跨企业数据科学、公共安全和创业领域的多元经历！他目前在 Circana 担任高级数据科学经理 II，同时在工作之余担任 Crews App 联合创始人兼 COO 以及 HustleOn 联合创始人兼 CTO/COO。此前他曾在安大略省警察局担任统计学家，并在芝加哥大学犯罪实验室参与了芝加哥市首个公共数据仪表板等开创性项目！" 
             },
             { 
                 keywords: ['leadership', 'manage', 'manager', 'team', 'leading', '领导', '管理', '经理', '团队', '带人', '导师', '主管', '监督', '总监'], 
-                response: "一达是一位经受过考验的领导者。在 Circana，他领导着一支由顾问、经理和分析师组成的团队，确保质量控制和高水平交付。在芝加哥大学犯罪实验室，他管理着复杂的多机构合作项目。他的领导风格是数据驱动、协作式的，并专注于赋能团队以推动战略影响。" 
+                response: "一达在大型企业与创业环境中都展现出了卓越的领导力。在 Circana，他领导着由顾问、经理和分析师组成的团队，确保高质量交付。在创业项目上，他作为 Crews App 联合创始人兼 COO 和 HustleOn 联合创始人兼 CTO/COO，统筹技术团队、产品战略、日常运营与商业化增长；此前在芝加哥大学犯罪实验室也管理过复杂的多机构合作项目。" 
             },
             { 
                 keywords: ['soft skills', 'communication', 'present', 'presentation', 'writing', '沟通', '表达', '演示', '讲解', '利益相关者', '汇报', '写作', '汇报', '变革管理'], 
@@ -289,6 +297,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ];
 
         const quickReplies = [
+            "讲讲他的创业项目",
             "他的核心技能是什么？",
             "讲讲他在 Circana 的工作",
             "他在哪里上的大学？",

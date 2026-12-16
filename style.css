@@ -943,6 +943,7 @@ section {
     font-size: 0.9rem;
     line-height: 1.4;
     word-wrap: break-word;
+    white-space: pre-line;
 }
 
 .bot-message {

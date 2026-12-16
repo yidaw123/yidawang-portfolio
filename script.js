@@ -263,16 +263,24 @@ document.addEventListener('DOMContentLoaded', () => {
                 response: "You can check out his interactive Tableau resume or download the PDF version from the 'CV' dropdown in the navigation bar above!" 
             },
             { 
-                keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', 'b2c', 'tech startup', 'entrepreneurship', 'collaboration', 'partner', 'crews', 'hustleon', 'founder', 'co-founder', 'coo', 'cto', 'ventures'], 
-                response: "Outside of his day job, Yida is building two startups! He's Co-Founder and COO of Crews (getcrews.app), a fitness and sports management app where you can customize search criteria to discover nearby players, join teams, find local events, stay connected with communities, and handle team management and secure Stripe payments. He's also Co-Founder and COO & CTO of HustleOn (hustleon.ca), a local services platform connecting customers with ID-verified independent providers, with no upfront provider fees and upfront access to Hustlers' pricing, ratings, reviews, and qualifications. Reach out on LinkedIn if you'd like to connect!" 
+                keywords: ['crews', 'crews app', 'getcrews', 'getcrews.app', 'sports', 'fitness', 'rec', 'leagues', 'league', 'gyms', 'sponsorships', 'pro accounts', 'grassroots', 'gta', 'stripe', 'go-to-market', 'roadmap', 'partnerships'], 
+                response: "At Crews App (getcrews.app), Yida is Co-Founder & COO—responsible for turning the vision into a scalable, functioning business by running day-to-day operations, driving growth, and shaping product strategy (while the CEO leads technical development and corporate direction).\n\nHis 4 main pillars at Crews:\n• Product & Strategy: Owns the product roadmap, defines core features (matching, profiles, Stripe payments), and directs technical contributors on what to build.\n• Growth & Marketing: Leads go-to-market strategy, user acquisition, and the initial grassroots launch in the GTA.\n• Operations & Finance: Oversees day-to-day workflows, early-stage HR (contractors/staff), and financial operations (billing, payments, income).\n• Partnerships & Monetization: Secures strategic partnerships with leagues, gyms, and influencers, and builds revenue streams like Pro accounts and sponsorships." 
+            },
+            { 
+                keywords: ['hustleon', 'hustle on', 'hustleon.ca', 'hustlers', 'hustler', 'local services', 'contractors', 'cto', 'cto/coo', 'coo & cto', 'hands-on coding', 'platform development', 'system integrations', 'automation', 'scalability', 'monetization'], 
+                response: "At HustleOn (hustleon.ca), Yida is Co-Founder & CTO/COO—serving as both the technical and operational engine responsible for building, maintaining, and scaling the platform's technology while driving business operations and monetization.\n\nHis key responsibilities at HustleOn:\n• Technology & Development: Leads technology strategy, hands-on coding, website/platform development, system integrations, and external dev resources.\n• Product & Operations: Oversees day-to-day operations, process improvements, data analytics, and core business and monetization models.\n• Growth & Scalability: Builds automation into the business, scales the platform technically as the user base grows, and drives operational efficiency to support marketing." 
+            },
+            { 
+                keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', 'startups', 'b2c', 'tech startup', 'entrepreneurship', 'collaboration', 'partner', 'founder', 'co-founder', 'coo', 'ventures', 'side project'], 
+                response: "Outside of his day job at Circana, Yida co-founded two startups:\n• Crews App (getcrews.app) — Co-Founder & COO: Runs product strategy & roadmap, go-to-market growth, day-to-day operations & finance, and partnerships & monetization.\n• HustleOn (hustleon.ca) — Co-Founder & CTO/COO: Serves as the technical and operational engine, leading hands-on coding and platform architecture alongside operations, analytics, automation, and monetization.\n\nAsk me specifically about Crews or HustleOn to hear more about his role at either one!" 
             },
             { 
                 keywords: ['experience', 'work', 'job', 'career', 'background', 'history', 'professional', 'roles', 'positions'], 
-                response: "Yida has an incredible career spanning the private and public sectors! He's currently at Circana leading data science teams, previously worked as a Statistician at the Ontario Provincial Police, and before that was a Project Manager at the UChicago Crime Lab working with CPD and the Mayor's Office. Ask me about any specific role!" 
+                response: "Yida has an incredible career spanning corporate data science, public safety, and startups! He's currently a Senior Data Science Manager II at Circana, and outside of that he's Co-Founder & COO at Crews App and Co-Founder & CTO/COO at HustleOn. Previously, he worked as a Statistician at the Ontario Provincial Police and as a Project Manager at the UChicago Crime Lab working with CPD and the Mayor's Office. Ask me about any specific role!" 
             },
             { 
                 keywords: ['leadership', 'manage', 'manager', 'team', 'leading', 'leadership style', 'mentor', 'mentoring', 'supervise', 'supervision', 'director'], 
-                response: "Yida is a proven leader. At Circana, he leads a team of consultants, managers, and analysts, ensuring quality control and high-level delivery. At the UChicago Crime Lab, he managed complex multi-agency projects. His leadership style is data-driven, collaborative, and focused on empowering his team to drive strategic impact." 
+                response: "Yida is a proven leader across both enterprise and startup environments. At Circana, he leads a team of consultants, managers, and analysts, ensuring quality control and high-level delivery. As Co-Founder & COO of Crews App and Co-Founder & CTO/COO of HustleOn, he directs technical contributors, product strategy, operations, and growth. Earlier at the UChicago Crime Lab, he managed complex multi-agency projects." 
             },
             { 
                 keywords: ['soft skills', 'communication', 'present', 'presentation', 'writing', 'stakeholder', 'briefing', 'negotiation', 'change management'], 
@@ -289,6 +297,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ];
 
         const quickReplies = [
+            "Tell me about his startups",
             "What are his core skills?",
             "Tell me about his work at Circana",
             "Where did he go to school?",
@@ -398,7 +407,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 let response = "";
                 if (bestMatch) {
-                    if (highestScore <= 2) {
+                    if (highestScore < 2) {
                         // Weak match
                         const preambles = [
                             "I'm not entirely sure, but this might be what you're looking for: ",
