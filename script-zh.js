@@ -45,6 +45,8 @@ document.addEventListener('DOMContentLoaded', () => {
     
     const searchIndex = [
         { title: '首页', url: 'index-zh.html', snippet: '正高级数据科学经理 @ Circana' },
+        { title: 'Crews', url: 'index-zh.html#ventures', snippet: '联合创始人兼首席运营官 (Co-Founder and COO) — 体育、健身与社交平台' },
+        { title: 'HustleOn', url: 'index-zh.html#ventures', snippet: '联合创始人兼首席运营官与首席技术官 (Co-Founder and COO & CTO) — 本地服务交易平台' },
         { title: '工作经验概览', url: 'experience-zh.html', snippet: '职业经历概述' },
         { title: 'Circana（前身为 IRI 和 NPD Group）', url: 'experience-zh.html#circana', snippet: '项目与产品管理、数据科学' },
         { title: '安大略省警察局', url: 'experience-zh.html#opp', snippet: '数据分析、交通、业务运营' },
@@ -261,8 +263,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 response: "您可以查看他的 Tableau 交互式简历，或从导航栏上方的'CV'下拉菜单下载 PDF 版本！" 
             },
             { 
-                keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', '创业', '初创', '项目', '合作', '合伙', '技术创业', 'b2c'], 
-                response: "这个网站本身就是他技能的展示！他总是在探索新的挑战，目前正寻求在创业、技术、B2C 和数据分析初创公司领域有所作为。如果您有兴趣合作，请通过 LinkedIn 联系！" 
+                keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', '创业', '初创', '项目', '合作', '合伙', '技术创业', 'b2c', 'crews', 'hustleon', 'founder', 'co-founder', 'coo', 'cto', '创始人', '创业项目'], 
+                response: "一达目前正积极打造两个 B2C 创业项目！他是 Crews（getcrews.app）的联合创始人兼首席运营官（COO），这是一个立足大多伦多地区、连接运动爱好者与活动组织者的双边体育、健身与社交平台。同时，他也是 HustleOn（hustleon.ca）的联合创始人兼首席运营官与首席技术官（COO & CTO），这是一个高资本效率的本地服务交易平台，主打核验服务商、按成交结算推广及双向授权的视频验证机制。如果您有兴趣合作，欢迎通过 LinkedIn 联系！" 
             },
             { 
                 keywords: ['experience', 'work', 'job', 'career', '经验', '工作', '职业', '经历', '专业', '背景', '履历'], 

@@ -45,6 +45,8 @@ document.addEventListener('DOMContentLoaded', () => {
     
     const searchIndex = [
         { title: 'Home', url: 'index.html', snippet: 'Senior Data Science Manager II @ Circana' },
+        { title: 'Crews', url: 'index.html#ventures', snippet: 'Co-Founder and COO — Sports, fitness & social networking marketplace' },
+        { title: 'HustleOn', url: 'index.html#ventures', snippet: 'Co-Founder and COO & CTO — Local services marketplace' },
         { title: 'Experience Overview', url: 'experience.html', snippet: 'Professional Experience snapshot' },
         { title: 'Circana (IRI & NPD Group)', url: 'experience.html#circana', snippet: 'Project & Product Management, Data Science' },
         { title: 'Ontario Provincial Police', url: 'experience.html#opp', snippet: 'Data Analysis, Traffic, Business Operations' },
@@ -261,8 +263,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 response: "You can check out his interactive Tableau resume or download the PDF version from the 'CV' dropdown in the navigation bar above!" 
             },
             { 
-                keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', 'b2c', 'tech startup', 'entrepreneurship', 'collaboration', 'partner'], 
-                response: "This website itself is a showcase of his skills! He's always exploring new challenges, currently looking to dabble in entrepreneurship, tech, B2C, and data analytics startups. If you're interested in collaborating, reach out on LinkedIn!" 
+                keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', 'b2c', 'tech startup', 'entrepreneurship', 'collaboration', 'partner', 'crews', 'hustleon', 'founder', 'co-founder', 'coo', 'cto', 'ventures'], 
+                response: "Yida is actively building two exciting B2C startups! He is Co-Founder and COO of Crews (getcrews.app), a two-sided sports, fitness, and social networking marketplace connecting players with organizers in the GTA. He is also Co-Founder and COO & CTO of HustleOn (hustleon.ca), a capital-efficient local services marketplace built on verified providers, performance-based demand, and opt-in dual-consent video verification. Reach out on LinkedIn if you'd like to collaborate!" 
             },
             { 
                 keywords: ['experience', 'work', 'job', 'career', 'background', 'history', 'professional', 'roles', 'positions'], 
