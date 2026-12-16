@@ -45,8 +45,8 @@ document.addEventListener('DOMContentLoaded', () => {
     
     const searchIndex = [
         { title: 'Home', url: 'index.html', snippet: 'Senior Data Science Manager II @ Circana' },
-        { title: 'Crews', url: 'index.html#ventures', snippet: 'Co-Founder and COO — Sports, fitness & social networking marketplace' },
-        { title: 'HustleOn', url: 'index.html#ventures', snippet: 'Co-Founder and COO & CTO — Local services marketplace' },
+        { title: 'Crews', url: 'index.html#ventures', snippet: 'Co-Founder and COO — Local sports & fitness app in the GTA' },
+        { title: 'HustleOn', url: 'index.html#ventures', snippet: 'Co-Founder and COO & CTO — Local services platform for verified providers' },
         { title: 'Experience Overview', url: 'experience.html', snippet: 'Professional Experience snapshot' },
         { title: 'Circana (IRI & NPD Group)', url: 'experience.html#circana', snippet: 'Project & Product Management, Data Science' },
         { title: 'Ontario Provincial Police', url: 'experience.html#opp', snippet: 'Data Analysis, Traffic, Business Operations' },
@@ -264,7 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
             },
             { 
                 keywords: ['project', 'portfolio', 'website', 'entrepreneur', 'startup', 'b2c', 'tech startup', 'entrepreneurship', 'collaboration', 'partner', 'crews', 'hustleon', 'founder', 'co-founder', 'coo', 'cto', 'ventures'], 
-                response: "Yida is actively building two exciting B2C startups! He is Co-Founder and COO of Crews (getcrews.app), a two-sided sports, fitness, and social networking marketplace connecting players with organizers in the GTA. He is also Co-Founder and COO & CTO of HustleOn (hustleon.ca), a capital-efficient local services marketplace built on verified providers, performance-based demand, and opt-in dual-consent video verification. Reach out on LinkedIn if you'd like to collaborate!" 
+                response: "Outside of his day job, Yida is building two startups! He's Co-Founder and COO of Crews (getcrews.app), an app launching in the GTA that helps people find local sports games and gives organizers easy tools to run leagues and collect payments. He's also Co-Founder and COO & CTO of HustleOn (hustleon.ca), a local services platform connecting customers with verified independent providers—with no upfront provider fees and optional dual-consent video recording to keep jobs transparent. Reach out on LinkedIn if you'd like to connect!" 
             },
             { 
                 keywords: ['experience', 'work', 'job', 'career', 'background', 'history', 'professional', 'roles', 'positions'], 
