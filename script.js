@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     const searchIndex = [
         { title: 'Home', url: 'index.html', snippet: 'Senior Data Science Manager II @ Circana' },
-        { title: 'Crews', url: 'index.html#ventures', snippet: 'Co-Founder and COO — Sports & fitness app for discovery, team management, social & Stripe payments' },
+        { title: 'Crews App', url: 'index.html#ventures', snippet: 'Co-Founder and COO — Sports & fitness app for discovery, team management, social & Stripe payments' },
         { title: 'HustleOn', url: 'index.html#ventures', snippet: 'Co-Founder and COO & CTO — Local services platform for verified providers' },
         { title: 'Experience Overview', url: 'experience.html', snippet: 'Professional Experience snapshot' },
         { title: 'Circana (IRI & NPD Group)', url: 'experience.html#circana', snippet: 'Project & Product Management, Data Science' },
