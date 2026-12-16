@@ -496,11 +496,6 @@ section {
     text-underline-offset: 4px;
 }
 
-.venture-link-icon {
-    font-size: 0.8rem;
-    opacity: 0.85;
-}
-
 .venture-role {
     display: inline-block;
     font-size: 0.85rem;
