@@ -256,8 +256,8 @@ document.addEventListener('DOMContentLoaded', () => {
             },
             {
                 id: 'uchicago',
-                exactBoost: ['uchicago', 'chicago', 'crime lab', 'sdsc', '芝加哥', '暴力减少仪表板'],
-                keywords: ['chicago', 'crime lab', 'sdsc', 'dashboard', '芝加哥', '犯罪', '仪表板', '市长', '暴力', '智能警务', 'cpd', '警察局', '副局长', '政策', '城市实验室', '同意令', '南区'],
+                exactBoost: ['uchicago', 'chicago', 'crime lab', '芝加哥'],
+                keywords: ['chicago', 'crime lab', '芝加哥', '犯罪', '市长', 'cpd', '警察局', '政策', '城市实验室', '南区', '区域协调'],
                 response: "在芝加哥大学犯罪与教育实验室担任项目经理兼嵌入式研究分析师期间，一达为芝加哥警察局和市长办公室提供咨询。他共同开发了芝加哥市首个公共数据仪表板（暴力减少仪表板），参与了荣获 2021 年 IJIS Thomas J. O'Reilly 创新奖的 SDSC 智能警务项目，并支持芝加哥警察局同意令合规项目。",
                 suggestions: ["他有哪些代表性成就？", "讲讲他在 OPP 的工作", "讲讲他在 Circana 的工作"]
             },
@@ -338,7 +338,7 @@ document.addEventListener('DOMContentLoaded', () => {
             {
                 id: 'location',
                 keywords: ['城市', '哪里', '在哪', '地点', '位置', '居住', '多伦多', '加拿大', '远程', '时区', 'location', 'toronto', 'canada'],
-                response: "一达目前常驻加拿大多伦多（大多伦多地区），此前在多伦多、安大略省、芝加哥和费城均有工作或求学经历。如果您想了解合作方式、远程沟通或具体地点安排，欢迎通过 LinkedIn 或邮件 yidaw93@hotmail.com 联系他。",
+                response: "一达的经历主要集中在加拿大安大略省（就读于多伦多大学、曾任职于安大略省警察局，创业项目 Crews App 也率先在大多伦多地区推出）。他也曾在芝加哥工作（芝加哥大学犯罪实验室）并在费城求学（宾夕法尼亚大学）。如需了解他目前所在地、远程合作或搬迁意向，建议直接通过 LinkedIn 或邮件 yidaw93@hotmail.com 联系他。",
                 suggestions: ["我怎么联系他？", "讲讲他的职业经历", "讲讲 Crews App"]
             },
             {
@@ -364,6 +364,89 @@ document.addEventListener('DOMContentLoaded', () => {
                 keywords: ['能问什么', '可以问什么', '怎么用', '帮助', '菜单', '话题', 'help', 'menu'],
                 response: "您可以问我关于一达的几乎任何问题，比如：\n• 工作经历（Circana、安大略省警察局、芝加哥大学犯罪实验室）\n• 创业项目与创始人角色（Crews App 与 HustleOn）\n• 领导力与管理风格\n• 核心技术栈（Python、SQL、Tableau、Power BI、机器学习）\n• 教育背景、主要成就、简历或联系方式。",
                 suggestions: ["他的领导力如何？", "讲讲他的创业项目", "他的核心技能是什么？", "我怎么联系他？"]
+            },
+            {
+                id: 'industries',
+                exactBoost: ['行业', '领域'],
+                keywords: ['行业', '领域', '板块', '客户', '市场', '快消', '零售', '公共部门', '私营部门'],
+                response: "一达的职业经历横跨多个行业：\n• 市场研究与咨询（Circana）：服务科技、快消品（CPG）、零售、媒体和综合商品等行业客户。\n• 公共安全与司法：安大略省警察局、芝加哥警察局以及芝加哥市长办公室（通过芝加哥大学犯罪实验室）。\n• 消费级科技交易平台：体育健身（Crews App）与本地服务（HustleOn）。",
+                suggestions: ["讲讲他在 Circana 的工作", "讲讲他在芝加哥大学的项目", "讲讲他的创业项目"]
+            },
+            {
+                id: 'conferences',
+                exactBoost: ['会议', '大会', 'crimefighters', 'iacp'],
+                keywords: ['会议', '大会', '论坛', '演讲', '分享', 'tableau', '打击犯罪者'],
+                response: "一达参加过多个执法与数据分析领域的专业会议：\n• Tableau 大会（2019年）\n• 国际警察局长协会大会（IACP，2019年）\n• 2018 年打击犯罪者大会（Crimefighters Conference）：他和团队向来自超过 25 个执法机构的观众展示了智能警务 Tableau 仪表板方案\n• 美国犯罪学学会年会（ASC，2015年）",
+                suggestions: ["他有哪些代表性成就？", "SDSC 是什么？", "他的沟通能力如何？"]
+            },
+            {
+                id: 'sdsc',
+                exactBoost: ['sdsc', '战略决策支持中心'],
+                keywords: ['sdsc', 'atc', '智能警务', '分区', '指挥官', '副局长', '侦探', 'rand', '兰德'],
+                response: "SDSC（战略决策支持中心）是芝加哥警察局行动局与芝加哥大学犯罪实验室合作推进的智能警务项目。一达：\n• 为三个芝加哥警察局分区开展犯罪与资源分析，向分区指挥官提供数据驱动的战略建议\n• 担任南区副局长的分析师，并兼任南区侦探局的 ATC（区域技术中心）分析师\n\nSDSC 荣获了 2021 年 IJIS Thomas J. O'Reilly 创新奖，并由兰德公司（RAND）进行了独立第三方评估。",
+                suggestions: ["暴力减少仪表板是什么？", "同意令项目做了什么？", "他有哪些代表性成就？"]
+            },
+            {
+                id: 'vrd',
+                exactBoost: ['暴力减少仪表板', 'vr仪表板', 'vr 仪表板'],
+                keywords: ['暴力减少', '仪表板', '枪击', '凶杀', 'tableau prep', '数据门户'],
+                response: "暴力减少仪表板（VR Dashboard）是芝加哥市首个公共数据仪表板，由一达在芝加哥大学犯罪实验室期间共同开发：\n• 替代了此前人工汇编的双周犯罪统计报告，追踪致命枪击、非致命枪击和非枪击凶杀案件\n• 使用 Tableau 和 Tableau Prep 耗时六个月开发，于 2021 年 5 月 27 日在市政网站正式上线\n• 一达还负责制作月度更新与故障排除简报、设计封面和底图，并为公共机构和社区组织主讲培训\n\n该工具获得了 CBS、FOX、MSN、Smart Cities World 和 The Chicago Defender 等多家媒体报道。",
+                suggestions: ["SDSC 是什么？", "讲讲他在芝加哥大学的项目", "他有哪些代表性成就？"]
+            },
+            {
+                id: 'consent_decree',
+                exactBoost: ['同意令'],
+                keywords: ['同意令', '警务改革', '巡逻', '合规', '缺勤', '休假'],
+                response: "在芝加哥警察局总部期间，一达参与了《芝加哥警察局同意令》（美国司法部联邦警务改革令）下的多个项目，重点包括：\n• 加强社区与警察之间的关系\n• 提升警力资源和巡逻效率\n• 分析人员数据（尤其是缺勤和休假趋势）以支持政策决策",
+                suggestions: ["SDSC 是什么？", "讲讲他在芝加哥大学的项目", "讲讲他在 OPP 的工作"]
+            },
+            {
+                id: 'links',
+                exactBoost: ['github', 'tableau public'],
+                keywords: ['github', 'git', '代码库', '链接', '主页', '社交', 'vizzes'],
+                response: "您可以在以下平台找到一达：\n• LinkedIn：linkedin.com/in/yidawang\n• GitHub：github.com/yidaw123\n• Tableau Public：public.tableau.com/app/profile/yida.wang24\n• Tableau 交互式简历与 PDF 简历：点击页面顶部导航栏的“简历”菜单即可查看",
+                suggestions: ["我怎么联系他？", "他的核心技能是什么？", "讲讲他的创业项目"]
+            },
+            {
+                id: 'website',
+                keywords: ['这个网站', '个人网站', '网站是谁', '双语网站'],
+                response: "这个中英双语个人网站（English & 中文）由一达搭建，展示了他的职业背景、工作经验详情、创业项目、Tableau 交互式简历，以及内置的我——AI 秘书。您可以随时点击顶部导航栏的地球图标切换语言。",
+                suggestions: ["我可以问什么？", "怎么看他的简历？", "讲讲他的职业经历"]
+            },
+            {
+                id: 'years',
+                exactBoost: ['几年', '多少年', '工作年限', '工龄', 'yoe'],
+                keywords: ['几年', '多少年', '工作年限', '工龄', '资历'],
+                response: `自 2016 年从宾夕法尼亚大学获得硕士学位以来，一达已积累了约 ${new Date().getFullYear() - 2016} 年的经验——横跨芝加哥大学犯罪实验室、安大略省警察局以及 Circana（现任高级数据科学经理 II），同时联合创立了 Crews App 和 HustleOn。`,
+                suggestions: ["讲讲他的职业经历", "他的领导力如何？", "讲讲他的创业项目"]
+            },
+            {
+                id: 'weakness',
+                exactBoost: ['缺点', '不足', '短板', '弱点'],
+                keywords: ['缺点', '不足', '短板', '弱点', '改进'],
+                response: "一达自己坦言，他最大的“缺点”就是太爱学习了——经常高估自己的精力，在 Udemy、edX 和 DataCamp 上报了远超能完成的课程！他目前也在持续精进 Python 技能，并学习在 Databricks 中部署机器学习模型。",
+                suggestions: ["他的核心技能是什么？", "为什么他是好人选？", "他的领导力如何？"]
+            },
+            {
+                id: 'personal',
+                exactBoost: ['多大', '年龄', '几岁', '工资', '薪资', '薪水', '收入', '电话', '手机号', '结婚', '婚姻', '妻子', '女友', '孩子'],
+                keywords: ['年龄', '多大', '几岁', '工资', '薪资', '电话', '隐私', '家庭', '婚姻'],
+                response: "为了保持专业性，我不便透露年龄、薪资、家庭或个人电话等私人信息。如果您想直接与一达沟通，最方便的方式是通过 LinkedIn（linkedin.com/in/yidawang）或邮件 yidaw93@hotmail.com 联系他。",
+                suggestions: ["我怎么联系他？", "讲讲他的职业经历", "他平时有什么爱好？"]
+            },
+            {
+                id: 'joke',
+                exactBoost: ['笑话', '段子', '搞笑'],
+                keywords: ['笑话', '段子', '搞笑', '幽默'],
+                response: "为什么数据科学家上班要带一把梯子？因为老板说要拿出“高层次（high-level）”的洞察。不过一达的真正强项还是 SQL 和仪表板，而不是脱口秀——要不要聊聊他的工作或创业项目？",
+                suggestions: ["讲讲他的创业项目", "他有哪些代表性成就？", "他的核心技能是什么？"]
+            },
+            {
+                id: 'frustration',
+                lowPriority: true,
+                keywords: ['没用', '笨', '蠢', '太差', '垃圾', '听不懂', '答非所问', '胡说'],
+                response: "抱歉没帮上忙！我是一个轻量级的网站助手，只了解一达个人网站上展示的内容。您可以试试点击下方的推荐问题，或者直接询问他的工作经历、领导力、创业项目、技术技能或联系方式。",
+                suggestions: ["我可以问什么？", "讲讲他的职业经历", "我怎么联系他？"]
             },
             {
                 id: 'hello',
@@ -463,6 +546,131 @@ document.addEventListener('DOMContentLoaded', () => {
             if (indicator) indicator.remove();
         };
 
+        const topicById = (id) => botKnowledge.find(item => item.id === id);
+        let lastTopicId = null;
+        let lastWasMore = false;
+
+        const topicDetails = {
+            circana: {
+                brief: "• Circana：高级数据科学经理 II，带领顾问、经理与分析师团队负责定价分析产品。",
+                more: "除了团队管理，一达在 Circana 也深度参与一线技术实践：他日常使用 SQL、SAS 和 Python 进行数据探索与建模，并正在学习在 Databricks 中部署机器学习模型。他的市场研究专长涵盖科技、消费品、零售、媒体和综合商品，兼具定量方法（大数据、预测建模）与定性方法（问卷、焦点小组、消费者行为分析）。"
+            },
+            skills: {
+                brief: "• 核心技能：Python、SQL、SAS、Tableau、Power BI，以及预测建模、机器学习和商业智能。",
+                more: "具体实践例子包括：使用 Tableau 和 Tableau Prep 共同开发芝加哥市暴力减少仪表板；在 OPP 将 Excel 报表自动化升级为 Power BI；在 Circana 日常使用 SQL、SAS 和 Python；以及作为 HustleOn 的 CTO/COO 亲手参与编码与平台开发。"
+            },
+            opp: {
+                brief: "• 安大略省警察局（OPP）：统计学家，主导交通分析、Power BI 自动化、市政合同定价及部门 50% 采购运营。",
+                more: "更多细节：他所在的部门参与编写的多份犯罪与司法报告发布在加拿大统计局（Statistics Canada）网站上；他还曾与包括 SAS 在内的供应商对接产品方案与合同，并管理决定 OPP 为小型市政当局和乡镇提供服务成本的财务统计模型。"
+            },
+            uchicago: {
+                brief: "• 芝加哥大学犯罪实验室：项目经理兼嵌入式研究分析师，服务芝加哥警察局与市长办公室，共同开发芝加哥首个公共数据仪表板。",
+                more: "更多细节：他最初为三个 CPD 分区做犯罪与资源分析，之后担任南区副局长的分析师及南区侦探局的 ATC 分析师；随后在 CPD 总部参与交通、人员管理及同意令合规项目，并领导芝加哥市长办公室区域协调会的南区数据工作。"
+            },
+            education: {
+                brief: "• 教育背景：宾夕法尼亚大学犯罪学硕士（2016）与多伦多大学犯罪学与社会学荣誉学士（2015）。",
+                more: "政策方向的犯罪学背景直接促成了他在芝加哥大学犯罪实验室、芝加哥警察局和安大略省警察局的公共安全分析工作，随后转型进入 Circana 的市场研究与数据科学领域。"
+            },
+            contact: {
+                brief: "• 联系方式：LinkedIn（linkedin.com/in/yidawang）或邮件 yidaw93@hotmail.com。",
+                more: "您也可以在 GitHub（github.com/yidaw123）和 Tableau Public（public.tableau.com/app/profile/yida.wang24）上查看他的公开作品。"
+            },
+            resume: {
+                brief: "• 简历：可在顶部“简历”下拉菜单中查看 Tableau 交互式简历或下载 PDF。",
+                more: "交互式简历使用 Tableau 制作，也体现了他长期打造公共数据仪表板的专长。"
+            },
+            crews: {
+                brief: "• Crews App：联合创始人兼 COO，统筹产品战略、市场增长、运营财务及合作商业化。",
+                more: "在产品功能上，Crews 是一款健身与运动管理应用，支持自定义筛选条件发现附近球友、加入现有球队并查找本地活动，还内置社交功能方便赛场外与社群互动，并为业余组织者和专业联赛提供球队管理及 Stripe 安全收付款工具。"
+            },
+            hustleon: {
+                brief: "• HustleOn：联合创始人兼 CTO/COO，主导技术架构、编码开发、业务运营与商业化。",
+                more: "在产品机制上，HustleOn 连接用户与实名认证的独立服务商及小型商户（“Hustlers”），服务商无需支付前期或按线索收费，客户还可提前比较报价、评分、真实评价与资质。"
+            },
+            startups: {
+                brief: "• 创业项目：联合创立 Crews App（COO）与 HustleOn（CTO/COO）。",
+                more: "两个项目都是消费级 B2C 平台：Crews 聚焦体育健身与赛事管理，HustleOn 聚焦本地服务交易。在 Crews 一达负责业务与运营（COO），在 HustleOn 则兼任技术与运营双负责人（CTO/COO）。"
+            },
+            experience: {
+                brief: "• 职业经历：Circana（现任）、Crews App 与 HustleOn（联合创始人）、OPP 与芝加哥大学犯罪实验室。",
+                more: "他还参加过 Tableau 大会（2019）、国际警察局长协会大会（IACP，2019）、2018 年 Crimefighters 大会（团队登台展示）以及美国犯罪学学会年会（2015）。"
+            },
+            leadership: {
+                brief: "• 领导力：在 Circana 带领分析团队，在创业项目统筹运营与技术，同时坚持亲自下场实践。",
+                more: "贯穿各段经历的共同点是：他将团队与跨部门管理能力与扎实的数据和编程实践结合在一起，并乐于迎接新挑战。"
+            },
+            product_ops: {
+                brief: "• 产品与运营：在多段经历中负责产品路线图、质量测试、GTM 推广、财务人事流程、SOP 与采购。"
+            },
+            achievements: {
+                brief: "• 代表性成果：芝加哥首个公共数据仪表板、获奖智能警务项目 SDSC，以及两个创业项目。",
+                more: "暴力减少仪表板经过六个月开发后于 2021 年 5 月 27 日在芝加哥市政网站上线，SDSC 也由兰德公司（RAND）进行了独立评估。"
+            },
+            softskills: {
+                brief: "• 沟通汇报：面向芝加哥警局高层的简报、行业大会分享、跨机构培训以及高管层答疑。",
+                more: "在 2018 年 Crimefighters 大会上，他的团队面向超过 25 家执法机构以及包含 CPD 前技术服务主任和 LAPD 前侦探副局长在内的评审团做了展示。"
+            },
+            hire: {
+                brief: "• 综合优势：扎实技术栈 + 团队与高管级领导力 + 创业实战落地能力。"
+            },
+            location: {
+                brief: "• 所在地区：经历以加拿大安大略省（多伦多地区）为核心。"
+            },
+            hobbies: {
+                brief: "• 兴趣爱好：迎接新挑战、打造创业项目以及在各大平台持续学新课。"
+            },
+            languages: {
+                brief: "• 语言能力：中英双语，外加 Python、SQL 和 SAS。"
+            },
+            industries: {
+                brief: "• 涉足行业：市场研究（科技/快消/零售/媒体）、公共安全与警务、消费级双边平台。"
+            },
+            conferences: {
+                brief: "• 参会经历：Tableau 大会与 IACP（2019）、Crimefighters（2018，登台展示）、ASC（2015）。"
+            },
+            sdsc: {
+                brief: "• SDSC：芝加哥警察局智能警务项目，一达负责多分区分析及南区高层与侦探支持。"
+            },
+            vrd: {
+                brief: "• 暴力减少仪表板：共同开发的芝加哥首个公共数据仪表板（2021年5月上线）。"
+            },
+            consent_decree: {
+                brief: "• 同意令项目：芝加哥警局总部的警民关系、巡逻效率与人员数据分析。"
+            },
+            links: {
+                brief: "• 公开主页：LinkedIn、GitHub（yidaw123）与 Tableau Public。"
+            },
+            years: {
+                brief: `• 工作年限：自 2016 年硕士毕业以来约 ${new Date().getFullYear() - 2016} 年专业经验。`
+            },
+            weakness: {
+                brief: "• 自我调侃：学心太重，经常报了过多在线课程。"
+            }
+        };
+
+        const knownToolNamesZh = {
+            python: 'Python', sql: 'SQL', sas: 'SAS', tableau: 'Tableau',
+            powerbi: 'Power BI', excel: 'Excel', databricks: 'Databricks'
+        };
+        const knownToolsZh = {
+            python: "Python：用于数据探索、建模和机器学习。他目前正在持续提升 Python 能力并学习在 Databricks 中部署 ML 模型。",
+            sql: "SQL：在 Circana 日常工作中用于数据探索和构建分析模型。",
+            sas: "SAS：在 Circana 日常使用（在安大略省警察局期间也曾与供应商 SAS 对接产品方案与合同）。",
+            tableau: "Tableau：曾使用 Tableau 和 Tableau Prep 共同开发芝加哥市暴力减少仪表板，他的交互式简历也是用 Tableau 制作的。",
+            powerbi: "Power BI：在安大略省警察局期间主导将传统 Excel 报表自动化升级为 Power BI 仪表板。",
+            excel: "Excel：在 OPP 期间将基于 Excel 的传统报表现代化并自动化为 Power BI。",
+            databricks: "Databricks：正在学习如何在 Databricks 中部署机器学习模型。"
+        };
+        const unlistedToolsZh = {
+            java: 'Java', javascript: 'JavaScript', typescript: 'TypeScript', react: 'React',
+            aws: 'AWS', azure: 'Azure', gcp: 'Google Cloud', spark: 'Spark', pyspark: 'PySpark',
+            hadoop: 'Hadoop', snowflake: 'Snowflake', looker: 'Looker', docker: 'Docker',
+            kubernetes: 'Kubernetes', stata: 'Stata', spss: 'SPSS', matlab: 'MATLAB', dbt: 'dbt',
+            airflow: 'Airflow', qlik: 'Qlik', alteryx: 'Alteryx', tensorflow: 'TensorFlow',
+            pytorch: 'PyTorch', golang: 'Go', rust: 'Rust'
+        };
+        const followUpZhPattern = /^(还有呢|还有吗|还有什么|多讲讲|详细讲讲|展开讲讲|继续|更多|再说说|然后呢|具体点|比如|举例)/;
+
         const zhAliases = [
             [/crewws/g, 'crews'],
             [/getcrews/g, 'crews'],
@@ -485,7 +693,12 @@ document.addEventListener('DOMContentLoaded', () => {
             [/牛不牛|牛逼|厉害吗|强吗/g, '优势'],
             [/搞啥|干嘛|干啥/g, '做什么'],
             [/能问啥/g, '能问什么'],
-            [/住在哪|在哪儿/g, '在哪']
+            [/住在哪|在哪儿/g, '在哪'],
+            [/工作几年|干了几年|几年经验/g, '几年'],
+            [/多少岁|几岁/g, '多大'],
+            [/tableau\s*public/g, 'tableau public'],
+            [/power\s*bi/g, 'powerbi'],
+            [/vr\s*仪表板/g, '暴力减少仪表板']
         ];
 
         const normalizeZhQuery = (rawText) => {
@@ -494,6 +707,125 @@ document.addEventListener('DOMContentLoaded', () => {
                 text = text.replace(pattern, replacement);
             }
             return text;
+        };
+
+        const answerQuery = (text) => {
+            const result = (response, suggestions = quickReplies, topicId = null) => {
+                if (topicId && topicDetails[topicId]) {
+                    lastTopicId = topicId;
+                }
+                return { response, suggestions, topicId };
+            };
+
+            const lowerText = normalizeZhQuery(text);
+            const scored = [];
+            const boostHits = new Set();
+
+            for (const item of botKnowledge) {
+                let score = 0;
+                const weightUnit = item.lowPriority ? 0.5 : 1;
+
+                if (item.exactBoost) {
+                    for (const boostKw of item.exactBoost) {
+                        if (lowerText.includes(boostKw.toLowerCase())) {
+                            score += 8;
+                            boostHits.add(item.id);
+                        }
+                    }
+                }
+
+                for (const kw of item.keywords) {
+                    if (lowerText.includes(kw.toLowerCase())) {
+                        score += Math.max(2, kw.length) * weightUnit;
+                    }
+                }
+                scored.push({ item, score });
+            }
+
+            scored.sort((a, b) => b.score - a.score);
+            const top = scored[0];
+            const second = scored[1];
+
+            // Specific tool lookup ("他会python吗", "他会用aws吗")
+            const hasGenericSkillWord = /(技能|技术栈|工具|能力|skills|tools|stack)/.test(lowerText);
+            const matchedKnown = Object.keys(knownToolsZh).filter(k => lowerText.includes(k));
+            const matchedUnlisted = [];
+            for (const k of Object.keys(unlistedToolsZh)) {
+                const re = new RegExp(`(^|[^a-z])${k}([^a-z]|$)`, 'i');
+                if (re.test(lowerText) && !matchedUnlisted.includes(unlistedToolsZh[k])) {
+                    matchedUnlisted.push(unlistedToolsZh[k]);
+                }
+            }
+            if ((matchedKnown.length || matchedUnlisted.length) && !hasGenericSkillWord && boostHits.size === 0) {
+                lastWasMore = false;
+                const lines = [];
+                if (matchedKnown.length) {
+                    const names = matchedKnown.map(k => knownToolNamesZh[k]).join('、');
+                    lines.push(`是的！${names} ${matchedKnown.length > 1 ? '都' : ''}是一达的核心技术工具：`);
+                    matchedKnown.forEach(k => lines.push(`• ${knownToolsZh[k]}`));
+                }
+                if (matchedUnlisted.length) {
+                    if (lines.length) lines.push('');
+                    lines.push(`网站上暂未列出 ${matchedUnlisted.join('、')}。他的核心技术栈包括 Python、SQL、SAS、Tableau 和 Power BI（目前也在学习 Databricks）。如需了解具体项目经验，建议通过 LinkedIn 或邮件 yidaw93@hotmail.com 直接询问他。`);
+                }
+                return result(lines.join('\n'), topicById('skills').suggestions, 'skills');
+            }
+
+            if (boostHits.has('crews') && boostHits.has('hustleon')) {
+                const startups = topicById('startups');
+                lastWasMore = false;
+                return result(startups.response, startups.suggestions, 'startups');
+            }
+
+            // Follow-ups ("还有呢", "详细讲讲")
+            if (followUpZhPattern.test(lowerText) && (!top || top.score < 4) && lastTopicId) {
+                const details = topicDetails[lastTopicId];
+                const lastItem = topicById(lastTopicId);
+                const sugg = lastItem && lastItem.suggestions ? lastItem.suggestions : quickReplies;
+                if (details && details.more && !lastWasMore) {
+                    lastWasMore = true;
+                    return result(details.more, sugg, lastTopicId);
+                }
+                return result("这就是我掌握的全部内容了！您还想了解一达的其他方面吗？", sugg, lastTopicId);
+            }
+
+            // Dual-topic questions ("他的技能和教育背景")
+            const isUchicagoPair = (a, b) =>
+                (a === 'uchicago' && (b === 'sdsc' || b === 'vrd' || b === 'consent_decree')) ||
+                (b === 'uchicago' && (a === 'sdsc' || a === 'vrd' || a === 'consent_decree'));
+            const hasConnector = /(和|与|以及|还有|、|对比|比较)/.test(lowerText);
+            if (hasConnector && top && second && top.score >= 2 && second.score >= 2 && second.score >= top.score * 0.65
+                && !isUchicagoPair(top.item.id, second.item.id)
+                && !top.item.lowPriority && !second.item.lowPriority
+                && topicDetails[top.item.id] && topicDetails[second.item.id]
+                && topicDetails[top.item.id].brief && topicDetails[second.item.id].brief) {
+                lastWasMore = false;
+                const response = `以下是两方面的简要概览：\n\n${topicDetails[top.item.id].brief}\n${topicDetails[second.item.id].brief}\n\n想深入了解其中哪一项，直接问我就好！`;
+                const sugg = [...new Set([...(top.item.suggestions || []).slice(0, 2), ...(second.item.suggestions || []).slice(0, 2)])].slice(0, 4);
+                return result(response, sugg, top.item.id);
+            }
+
+            if (top && top.score > 0) {
+                lastWasMore = false;
+                let response = top.item.response;
+                if (top.score < 2 && !top.item.lowPriority) {
+                    const preambles = [
+                        "我不完全确定，但这可能是您想了解的内容：",
+                        "如果我理解正确的话，您是在问这个：",
+                        "我想这应该涵盖了您感兴趣的内容："
+                    ];
+                    response = preambles[Math.floor(Math.random() * preambles.length)] + "\n\n" + top.item.response;
+                }
+                const sugg = top.item.suggestions && top.item.suggestions.length > 0 ? top.item.suggestions : quickReplies;
+                return result(response, sugg, top.item.id);
+            }
+
+            const fallbacks = [
+                "我不太明白您的意思，但一达的背景非常出色！您想了解他的技能、在 Circana 的工作、创业项目，还是他的领导力？",
+                "我没太听懂。您可以尝试询问他在芝加哥大学的经历、他的 Python/SQL 技能、他的创业项目（Crews 与 HustleOn），或者如何联系他！",
+                "我还在学习中，但我绝对可以告诉您一达在 Circana 的领导经历、他的创业项目或他在警察局的项目。您对什么感兴趣？"
+            ];
+            return result(fallbacks[Math.floor(Math.random() * fallbacks.length)]);
         };
 
         const handleUserMessage = () => {
@@ -506,69 +838,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
             setTimeout(() => {
                 removeTypingIndicator();
-                const lowerText = normalizeZhQuery(text);
-                
-                let bestMatch = null;
-                let highestScore = 0;
-                const boostHits = new Set();
-
-                for (const item of botKnowledge) {
-                    let score = 0;
-                    const weightUnit = item.lowPriority ? 0.5 : 1;
-
-                    if (item.exactBoost) {
-                        for (const boostKw of item.exactBoost) {
-                            if (lowerText.includes(boostKw.toLowerCase())) {
-                                score += 8;
-                                boostHits.add(item.id);
-                            }
-                        }
-                    }
-
-                    for (const kw of item.keywords) {
-                        if (lowerText.includes(kw.toLowerCase())) {
-                            score += Math.max(2, kw.length) * weightUnit;
-                        }
-                    }
-                    
-                    if (score > highestScore) {
-                        highestScore = score;
-                        bestMatch = item;
-                    }
-                }
-
-                if (boostHits.has('crews') && boostHits.has('hustleon')) {
-                    bestMatch = botKnowledge.find(item => item.id === 'startups') || bestMatch;
-                    highestScore = Math.max(highestScore, 16);
-                }
-
-                let response = "";
-                let nextSuggestions = quickReplies;
-                if (bestMatch) {
-                    if (highestScore < 2 && !bestMatch.lowPriority) {
-                        const preambles = [
-                            "我不完全确定，但这可能是您想了解的内容：",
-                            "如果我理解正确的话，您是在问这个：",
-                            "我想这应该涵盖了您感兴趣的内容："
-                        ];
-                        response = preambles[Math.floor(Math.random() * preambles.length)] + "\n\n" + bestMatch.response;
-                    } else {
-                        response = bestMatch.response;
-                    }
-                    if (bestMatch.suggestions && bestMatch.suggestions.length > 0) {
-                        nextSuggestions = bestMatch.suggestions;
-                    }
-                } else {
-                    const fallbacks = [
-                        "我不太明白您的意思，但一达的背景非常出色！您想了解他的技能、在 Circana 的工作、创业项目，还是他的领导力？",
-                        "我没太听懂。您可以尝试询问他在芝加哥大学的经历、他的 Python/SQL 技能、他的创业项目（Crews 与 HustleOn），或者如何联系他！",
-                        "我还在学习中，但我绝对可以告诉您一达在 Circana 的领导经历、他的创业项目或他在警察局的项目。您对什么感兴趣？"
-                    ];
-                    response = fallbacks[Math.floor(Math.random() * fallbacks.length)];
-                }
-                
-                addMessage(response, false);
-                setTimeout(() => showQuickReplies(nextSuggestions), 800);
+                const res = answerQuery(text);
+                addMessage(res.response, false);
+                setTimeout(() => showQuickReplies(res.suggestions), 800);
             }, 800 + Math.random() * 800);
         };
 
