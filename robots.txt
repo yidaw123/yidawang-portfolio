@@ -2,7 +2,8 @@
 User-agent: *
 Allow: /
 
-# Disallow internal system files
+# Disallow backup and internal system files
+Disallow: /Final_v1/
 Disallow: /check_twb.py
 Disallow: /check_twb.ps1
 Disallow: /serve.ps1

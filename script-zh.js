@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const searchResults = document.getElementById('search-results');
     
     const searchIndex = [
-        { title: '首页', url: 'index-zh.html', snippet: '正高级数据科学经理 @ Circana' },
+        { title: '首页', url: 'index-zh.html', snippet: '高级数据科学经理 II @ Circana' },
         { title: 'Crews App', url: 'index-zh.html#ventures', snippet: '联合创始人兼首席运营官 (Co-Founder and COO) — 运动发现、球队管理、社交与 Stripe 支付应用' },
         { title: 'HustleOn', url: 'index-zh.html#ventures', snippet: '联合创始人兼首席运营官与首席技术官 (Co-Founder and COO & CTO) — 实名认证本地服务平台' },
         { title: '工作经验概览', url: 'experience-zh.html', snippet: '职业经历概述' },
